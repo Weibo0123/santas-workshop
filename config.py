@@ -1,5 +1,5 @@
 # Workshop configuration
-GIFT_ROOM = "workshop"
+GIFT_ROOM = "toy-archive"
 MAX_ELVES = 42
 SLEIGH_SPEED = 88
 REINDEER = 9
