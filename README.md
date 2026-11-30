@@ -9,7 +9,7 @@ Every gift has its place, every elf has a task, and everything runs according to
 At the heart of the workshop lies Santa's personal vault, where the most precious holiday treasures are kept.
 
 Merry Christmas! 🎄
-
+Elves: please run tests before pushing.
 <!--
 I wonder what happened to that little note the elves used to keep around.
 Santa wasn't too happy about it and insisted it be taken down.
