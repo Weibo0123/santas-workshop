@@ -1,0 +1,2 @@
+NAMES = ["Dasher", "Dancer", "Prancer", "Vixen", "Comet",
+         "Cupid", "Donner", "Blitzen", "Rudolph"]
