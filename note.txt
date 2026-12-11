@@ -1,0 +1,9 @@
+A curious thing about memories...
+
+Some of them get quietly rewritten. The new version is kept
+in a drawer that git clone never opens.
+
+The elves say there's nothing unusual about it.
+But wouldn't you want to see what the story became?
+
+— The Elves
