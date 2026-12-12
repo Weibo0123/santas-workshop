@@ -1,1 +1,1 @@
-TOYS = ["train", "doll", "robot", "puzzle"]
+TOYS = ["train", "doll", "robot", "puzzle", "yo-yo"]
