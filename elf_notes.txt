@@ -1,4 +1,0 @@
-Note to self:
-The gift room wasn't always here.
-Someone moved it once, though I can't remember why.
-If I ever lose track of it again, config.py should remember it.
